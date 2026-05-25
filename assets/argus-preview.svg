@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00c2ff;stop-opacity:0.12"/>
+      <stop offset="100%" style="stop-color:#7b61ff;stop-opacity:0.18"/>
+    </linearGradient>
+    <radialGradient id="pingGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" style="stop-color:#00c2ff;stop-opacity:0.35"/>
+      <stop offset="100%" style="stop-color:#00c2ff;stop-opacity:0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Fondo -->
+  <rect width="300" height="200" fill="#0d0d0d"/>
+  <rect width="300" height="200" fill="url(#bgGrad)"/>
+
+  <!-- Grid sutil -->
+  <g stroke="#00c2ff" stroke-opacity="0.06" stroke-width="1">
+    <line x1="0" y1="50" x2="300" y2="50"/>
+    <line x1="0" y1="100" x2="300" y2="100"/>
+    <line x1="0" y1="150" x2="300" y2="150"/>
+    <line x1="75" y1="0" x2="75" y2="200"/>
+    <line x1="150" y1="0" x2="150" y2="200"/>
+    <line x1="225" y1="0" x2="225" y2="200"/>
+  </g>
+
+  <!-- Glow central -->
+  <circle cx="150" cy="95" r="55" fill="url(#pingGlow)"/>
+
+  <!-- Anillos GPS ping -->
+  <circle cx="150" cy="95" r="8" fill="#00c2ff" opacity="0.95"/>
+  <circle cx="150" cy="95" r="22" fill="none" stroke="#00c2ff" stroke-width="1.2" opacity="0.55"/>
+  <circle cx="150" cy="95" r="38" fill="none" stroke="#00c2ff" stroke-width="0.8" opacity="0.3"/>
+  <circle cx="150" cy="95" r="55" fill="none" stroke="#00c2ff" stroke-width="0.5" opacity="0.15"/>
+
+  <!-- Nodos LoRa mesh -->
+  <circle cx="62" cy="55" r="4" fill="#7b61ff" opacity="0.85"/>
+  <circle cx="230" cy="45" r="4" fill="#7b61ff" opacity="0.85"/>
+  <circle cx="248" cy="150" r="4" fill="#7b61ff" opacity="0.85"/>
+  <circle cx="48" cy="148" r="4" fill="#7b61ff" opacity="0.85"/>
+  <circle cx="190" cy="168" r="3" fill="#7b61ff" opacity="0.6"/>
+  <circle cx="105" cy="168" r="3" fill="#7b61ff" opacity="0.6"/>
+
+  <!-- Líneas de conexión mesh (dashed) -->
+  <g stroke="#7b61ff" stroke-width="0.7" stroke-opacity="0.45" stroke-dasharray="4,4">
+    <line x1="62" y1="55" x2="150" y2="95"/>
+    <line x1="230" y1="45" x2="150" y2="95"/>
+    <line x1="248" y1="150" x2="150" y2="95"/>
+    <line x1="48" y1="148" x2="150" y2="95"/>
+    <line x1="190" y1="168" x2="150" y2="95"/>
+    <line x1="105" y1="168" x2="150" y2="95"/>
+    <line x1="62" y1="55" x2="230" y2="45"/>
+    <line x1="48" y1="148" x2="248" y2="150"/>
+  </g>
+
+  <!-- Labels nodos -->
+  <text x="42" y="49" font-family="monospace" font-size="7" fill="#7b61ff" opacity="0.7">ESP32</text>
+  <text x="234" y="39" font-family="monospace" font-size="7" fill="#7b61ff" opacity="0.7">LoRa</text>
+  <text x="252" y="163" font-family="monospace" font-size="7" fill="#7b61ff" opacity="0.7">GCP</text>
+  <text x="19" y="145" font-family="monospace" font-size="7" fill="#7b61ff" opacity="0.7">App</text>
+
+  <!-- Barra inferior con nombre -->
+  <rect x="0" y="178" width="300" height="22" fill="#000000" opacity="0.5"/>
+  <text x="150" y="193" text-anchor="middle" font-family="'Space Grotesk', sans-serif" font-size="11" font-weight="700" letter-spacing="5" fill="#eaeaea" opacity="0.95">ARGUS SECURE</text>
+
+  <!-- Tag superior -->
+  <text x="150" y="18" text-anchor="middle" font-family="monospace" font-size="8" fill="#00c2ff" opacity="0.65" letter-spacing="2">IoT · GPS · MESH · 4G</text>
+</svg>
