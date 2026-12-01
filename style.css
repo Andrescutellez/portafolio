@@ -17,7 +17,8 @@
 * { margin: 0; padding: 0; box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 72px; }
 body { background: var(--bg); color: var(--text); font-family: var(--font); line-height: 1.6; }
-img { max-width: 100%; display: block; }
+/* height:auto: sin esto el alto del atributo HTML (height="630") estira la imagen */
+img { max-width: 100%; height: auto; display: block; }
 a { color: inherit; }
 
 .wrap { width: min(1120px, 100% - 2.5rem); margin-inline: auto; }
@@ -68,7 +69,7 @@ h3 { font-size: 1.05rem; margin-bottom: 0.5rem; }
 /* ── Inicio ── */
 .hero {
     display: grid; grid-template-columns: 1.3fr 1fr; align-items: center; gap: 3rem;
-    min-height: calc(100vh - 64px); padding-block: 3rem;
+    min-height: min(720px, calc(100vh - 64px)); padding-block: 3rem;
 }
 .hero__role { color: var(--accent); font-weight: 600; margin-bottom: .8rem; }
 .hero h1 { font-size: clamp(2.6rem, 6vw, 4.4rem); margin-bottom: 1.2rem; }
@@ -93,18 +94,17 @@ h3 { font-size: 1.05rem; margin-bottom: 0.5rem; }
 .card p { color: var(--text-2); font-size: .94rem; }
 
 /* ── Argus ── */
-.case__shot img { border-radius: 14px; border: 1px solid var(--border); }
-.case__shot:hover img { border-color: var(--accent); }
-.case__phones { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1rem; }
-.case__phones figure { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 1rem 1rem .8rem; }
-.case__phones img { width: min(220px, 100%); margin-inline: auto; border-radius: 18px; }
+/* Encabezado en dos columnas: texto y datos a la izquierda, imagen a la derecha */
+.case__head { display: grid; grid-template-columns: 1fr 1.1fr; gap: 2.5rem; align-items: center; margin-bottom: 2.5rem; }
+.case__head .section__lede { margin-bottom: 1.6rem; }
+.case__shot img { border-radius: 14px; border: 1px solid var(--border); width: 100%; }
+/* Tres pantallas del celular, tamaño de teléfono real y no a todo el ancho */
+.case__phones { display: flex; justify-content: center; gap: 2.5rem; margin-bottom: 2.5rem; }
+.case__phones figure { width: 190px; }
+.case__phones img { width: 100%; border-radius: 22px; border: 1px solid var(--border); }
 .case__phones figcaption { text-align: center; color: var(--text-2); font-size: .86rem; margin-top: .7rem; }
-@media (max-width: 640px) {
-    /* En el celular las tres pantallas se deslizan de lado en vez de apilarse */
-    .case__phones { grid-auto-flow: column; grid-template-columns: none; grid-auto-columns: 70%; overflow-x: auto; scroll-snap-type: x mandatory; }
-    .case__phones figure { scroll-snap-align: start; }
-}
-.case__facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin: 1.5rem 0; }
+.case__shot:hover img { border-color: var(--accent); }
+.case__facts { display: grid; grid-template-columns: repeat(2, 1fr); gap: .8rem; margin: 0 0 1.6rem; }
 .fact { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1rem 1.2rem; }
 .fact strong { display: block; font-family: var(--font-title); font-size: 1.4rem; color: var(--accent); }
 .fact span { color: var(--text-2); font-size: .88rem; }
@@ -113,9 +113,14 @@ h3 { font-size: 1.05rem; margin-bottom: 0.5rem; }
 .case__features strong { color: var(--text); }
 .case__actions { display: flex; flex-wrap: wrap; gap: .75rem; }
 
-@media (max-width: 820px) {
-    .case__facts { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 900px) {
+    .case__head { grid-template-columns: 1fr; gap: 1.8rem; }
     .case__grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+    /* En el celular las pantallas se deslizan de lado en vez de apilarse */
+    .case__phones { justify-content: flex-start; gap: 1rem; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: .5rem; }
+    .case__phones figure { flex: 0 0 62%; width: auto; scroll-snap-align: start; }
 }
 
 /* ── Habilidades ── */
