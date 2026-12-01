@@ -82,14 +82,14 @@
                         Construyo proyectos end-to-end: desde el firmware en microcontroladores hasta el backend en la nube, la app móvil y las interfaces web.
                         Me interesa resolver problemas reales integrando hardware, redes y software en un solo sistema cohesionado.</p>
                         <br>
-                    <p><strong>Proyecto principal:</strong> Argus Secure — sistema IoT de seguridad para motocicletas con firmware ESP32, red mesh LoRa, backend Node.js en GCP, app Flutter y plataformas web React.</p>
+                    <p><strong>Proyecto principal:</strong> Argus Secure — plataforma de rastreo y seguridad para motos, en venta en Bogotá. La construí de punta a punta: servidores TCP propios para GPS 4G, backend Node.js en tiempo real, app Flutter en Google Play, webs React y un dispositivo propio con ESP32.</p>
 
                     <div class="knowledge flex flex-column gap-3 mt-5">
                         <div class="knowledge flex flex-column gap-4 mt-5">
 
                         <div>
                             <p><strong>Sistemas embebidos & electrónica</strong></p>
-                            <p class="text-gray-500">ESP32, firmware en C++, máquinas de estado, sensores y diagnóstico técnico</p>
+                            <p class="text-gray-500">ESP32 con ESP-IDF y FreeRTOS en C++, módem 4G, GPS, acelerómetro, diseño de placa en EasyEDA</p>
                             <div class="progress__bar">
                                 <span style="--width: 80%"></span>
                             </div>
@@ -97,7 +97,7 @@
 
                         <div>
                             <p><strong>Comunicación & redes IoT</strong></p>
-                            <p class="text-gray-500">LoRa mesh, BLE, TCP/IP, protocolos binarios y transmisión en tiempo real</p>
+                            <p class="text-gray-500">TCP/IP, protocolos binarios de GPS (GT06), BLE con OTA, 4G y transmisión en tiempo real</p>
                             <div class="progress__bar">
                                 <span style="--width: 75%"></span>
                             </div>
@@ -105,7 +105,7 @@
 
                         <div>
                             <p><strong>Backend & APIs</strong></p>
-                            <p class="text-gray-500">Node.js, Express, JWT, WebSockets, MongoDB, PostgreSQL, GCP</p>
+                            <p class="text-gray-500">Node.js, Express, Socket.io, JWT, MongoDB, PostgreSQL/PostGIS, pagos en línea, notificaciones push</p>
                             <div class="progress__bar">
                                 <span style="--width: 68%"></span>
                             </div>
@@ -113,14 +113,14 @@
 
                         <div>
                             <p><strong>Desarrollo de aplicaciones</strong></p>
-                            <p class="text-gray-500">Flutter, React, interfaces web y apps móviles conectadas a backend real</p>
+                            <p class="text-gray-500">Flutter (app en Google Play), React y mapas en vivo con MapLibre</p>
                             <div class="progress__bar">
                                 <span style="--width: 62%"></span>
                             </div>
                         </div>
 
                         <p class="text-gray-400">
-                            ESP32 · LoRa · BLE · TCP/IP · Node.js · MongoDB · PostgreSQL · React · Flutter · GCP
+                            ESP32 · BLE · TCP/IP · Node.js · MongoDB · PostgreSQL · React · Flutter · Linux · Docker · nginx
                         </p>
 
                         </div>
@@ -238,7 +238,7 @@
             <div class="services__title flex flex-column gap-3 text-center">
                 <h1 class="text-3xl md:text-5xl">En lo que estoy trabajando</h1>
                 <p class="text-gray-400 text-sm md:text-base">
-                    Actualmente enfocado en el aprendizaje y desarrollo de sistemas que integran hardware, software y comunicación entre dispositivos.
+                    Lo que construyo y mantengo hoy en Argus Secure: hardware, servidores, apps e infraestructura en producción.
                 </p>
             </div>
 
@@ -258,7 +258,7 @@
                         <i class="fa-solid fa-signal"></i>
                     </div>
                     <div class="service__name">
-                        <p>Comunicación LoRa y BLE</p>
+                        <p>GPS 4G y Bluetooth</p>
                     </div>
                 </div>
 
@@ -267,7 +267,7 @@
                         <i class="fa-solid fa-server"></i>
                     </div>
                     <div class="service__name">
-                        <p>Backend básico y APIs</p>
+                        <p>Backend en tiempo real y APIs</p>
                     </div>
                 </div>
 
@@ -276,7 +276,7 @@
                         <i class="fa-solid fa-code"></i>
                     </div>
                     <div class="service__name">
-                        <p>Desarrollo web</p>
+                        <p>Apps web y móviles</p>
                     </div>
                 </div>
 
@@ -291,10 +291,10 @@
 
                 <div class="card flex align-items-center col-12 sm:col-6 lg:col-4 gap-3 p-2">
                     <div class="service__logo flex align-items-center justify-content-center">
-                        <i class="fa-solid fa-wifi"></i>
+                        <i class="fa-solid fa-server"></i>
                     </div>
                     <div class="service__name">
-                        <p>Pruebas de comunicación</p>
+                        <p>Servidores Linux y despliegue</p>
                     </div>
                 </div>
 
@@ -406,14 +406,14 @@
                 <div class="project__card iot backend argus-featured">
                     <img src="./assets/argus.png" alt="Argus Secure — Sistema IoT">
 
-                    <span class="badge-wip">En desarrollo</span>
+                    <span class="badge-wip">En producción</span>
 
                     <div class="overlay"></div>
 
                     <div class="project__info flex w-full flex-column justify-content-center align-items-center text-center">
                         <h2>Argus Secure</h2>
                         <p>
-                            Sistema IoT end-to-end de seguridad para motocicletas. Firmware ESP32 · red mesh LoRa · módulo 4G+GPS · backend Node.js en GCP · app Flutter · plataformas web React. Tracking en tiempo real, ARM/DISARM remoto y alertas de movimiento.
+                            Rastreo y seguridad para motos, en venta en Bogotá. Servidores TCP para GPS 4G · backend Node.js en tiempo real · app Flutter · webs React · dispositivo propio con ESP32. Ubicación en vivo, corte de motor remoto y alarmas.
                         </p>
                     </div>
                 </div>
@@ -463,7 +463,7 @@
                             <h3>Enfoque</h3>
 
                             <p class="text-gray-400">Sistemas embebidos</p>
-                            <p class="text-gray-400">Comunicación LoRa & BLE</p>
+                            <p class="text-gray-400">GPS 4G y Bluetooth</p>
                             <p class="text-gray-400">Backend & APIs</p>
                             <p class="text-gray-400">Integración de sistemas</p>
                         </div>

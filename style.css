@@ -10,6 +10,8 @@
     --font-color: #eaeaea;
     --secondary-bg-color: #00c2ff;
     --accent-color: #7b61ff;
+    /* Texto sobre el azul de acento: oscuro, porque blanco sobre #00c2ff casi no se lee. */
+    --on-accent: #04121a;
 
     --font-main: "Inter", sans-serif;
     --font-title: "Space Grotesk", sans-serif;
@@ -53,17 +55,6 @@ body::-webkit-scrollbar-track {
     background-color: rgba(104, 103, 103, 0.3);
 }
 
-body::before {
-    content: "";
-    position: fixed;
-    width: 500px;
-    height: 500px;
-    background: radial-gradient(circle, rgba(0,194,255,0.15), transparent 70%);
-    top: 20%;
-    left: 60%;
-    filter: blur(80px);
-    z-index: -1;
-}
 
 /* ------- HEADER -------- */
 .navbar {
@@ -89,16 +80,18 @@ h1, h2, h3, .logo {
 
 .hireMe__button a {
     background-color: var(--secondary-bg-color);
-    color: var(--font-color);
+    color: var(--on-accent);
+    font-weight: 600;
     font-family: var(--font);
     font-size: small;
     padding: 1rem 1.5rem;
     border-color: unset;
     border-width: 0;
-    background: linear-gradient(135deg, #00c2ff, #7b61ff);
+    background: var(--secondary-bg-color);
 }
 .header__info ul li:hover {
     background-color: var(--secondary-bg-color);
+    color: var(--on-accent);
 }
 
 
@@ -168,8 +161,7 @@ h1, h2, h3, .logo {
     .header__info {
         padding-top: 120px;
         height: 100vh;
-        background: rgba(10, 10, 10, 0.95);
-        backdrop-filter: blur(10px);    
+        background: #0a0a0a;
         width: 100%;
         position: absolute;
         top: 0;
@@ -238,27 +230,30 @@ h1, h2, h3, .logo {
     width: 30px;
     height: 10px;
 
-    background: linear-gradient(135deg, #00c2ff, #7b61ff);
+    background: var(--secondary-bg-color);
 
     clip-path: polygon(50% 100%, 0 0, 100% 0);
 }
 
 .message__text {
     padding: 1rem;
-    background: linear-gradient(135deg, #00c2ff, #7b61ff);
+    color: var(--on-accent);
+    font-weight: 600;
+    background: var(--secondary-bg-color);
 }
 .home__buttons button {
     padding: 1rem 2rem;
     color: var(--font-color);
-    background: linear-gradient(135deg, #00c2ff, #7b61ff);
+    background: var(--secondary-bg-color);
 }
 
 .home__buttons a {
     background-color: var(--secondary-bg-color);
     font-size: 0.9rem;
-    color: #fff;
+    color: var(--on-accent);
+    font-weight: 600;
     padding: 1rem 1.5rem;
-    background: linear-gradient(135deg, #00c2ff, #7b61ff);
+    background: var(--secondary-bg-color);
 }
 .home__buttons button {
     background-color: transparent;
@@ -268,7 +263,7 @@ h1, h2, h3, .logo {
     font-size: 0.9rem;
     color: #fff;
     padding: 1rem 1.5rem;
-    background: linear-gradient(135deg, #00c2ff, #7b61ff);
+    background: var(--secondary-bg-color);
 }
 
 @media screen and (max-width: 576px) {
@@ -277,7 +272,7 @@ h1, h2, h3, .logo {
     }
     .home__buttons a {
         padding: 1rem 1rem !important;
-        background: linear-gradient(135deg, #00c2ff, #7b61ff);
+        background: var(--secondary-bg-color);
     }
 }
 @media screen and (max-width: 1200px) {
@@ -310,7 +305,7 @@ h1, h2, h3, .logo {
     display: block;
     height: 100%;
     border-radius: 10px;
-    background: linear-gradient(135deg, #00c2ff, #7b61ff);
+    background: var(--secondary-bg-color);
 
     width: 0;
     animation: loadBar 1.5s ease forwards;
@@ -332,7 +327,7 @@ h1, h2, h3, .logo {
 
 .freelancer {
     height: 50vh;
-    background-image: linear-gradient(rgba(0, 0, 0, 0.9), rgba(0, 0, 0, 0.9)) ,url(./assets/freelancer2.webp);
+    background-color: #0a0a0a;
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
@@ -360,7 +355,7 @@ h1, h2, h3, .logo {
 }
 
 .card:hover {
-    background: linear-gradient(135deg, #00c2ff20, #7b61ff20);
+    background: #16202a;
     transform: translateY(-5px);
 }
 .card:hover .service__logo {
@@ -395,14 +390,7 @@ h1, h2, h3, .logo {
 }
 
 .project__card .overlay {
-    background: linear-gradient(
-        180deg,
-        rgba(0, 0, 0, 0.4) 0%,
-        rgba(0, 0, 0, 0.6) 60%,
-        rgba(0, 0, 0, 0.85) 100%
-    );
-    backdrop-filter: blur(2.7px);
-    -webkit-backdrop-filter: blur(2.7px);
+    background: rgba(0, 0, 0, 0.8);
     position: absolute;
     height: 100%;
     width: 100%;
@@ -532,8 +520,9 @@ footer {
     padding: 0.5rem 1.2rem;
     border-radius: 8px;
 
-    background: linear-gradient(135deg, #00c2ff, #7b61ff);
-    color: #fff;
+    background: var(--secondary-bg-color);
+    color: var(--on-accent);
+    font-weight: 600;
 
     text-decoration: none;
     font-size: 0.85rem;
@@ -573,8 +562,9 @@ footer {
 
 /* botón principal */
 .project-btn.primary {
-    background: linear-gradient(135deg, #00c2ff, #7b61ff);
-    color: #fff;
+    background: var(--secondary-bg-color);
+    color: var(--on-accent);
+    font-weight: 600;
 }
 
 /* botón secundario */
@@ -604,13 +594,7 @@ footer {
 /* ------- ARGUS FEATURED CARD ------- */
 
 .argus-featured {
-    border: 1px solid rgba(0, 194, 255, 0.25);
-    box-shadow: 0 0 18px rgba(0, 194, 255, 0.12), 0 0 40px rgba(123, 97, 255, 0.07);
-    transition: box-shadow 0.3s ease, transform 0.3s ease;
-}
-
-.argus-featured:hover {
-    box-shadow: 0 0 28px rgba(0, 194, 255, 0.25), 0 0 60px rgba(123, 97, 255, 0.15);
+    border: 1px solid var(--secondary-bg-color);
 }
 
 /* Badge "En desarrollo" */
@@ -625,7 +609,7 @@ footer {
     font-family: var(--font-main);
     font-weight: 600;
     letter-spacing: 0.5px;
-    color: #fff;
-    background: linear-gradient(135deg, #00c2ff, #7b61ff);
+    color: var(--on-accent);
+    background: var(--secondary-bg-color);
     pointer-events: none;
 }
