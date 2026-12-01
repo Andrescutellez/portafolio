@@ -38,13 +38,10 @@
                     <li onclick="scrollToSection('portfolio')">Proyectos</li>
                     <li onclick="scrollToSection('contact')">Contacto</li>
                 </ul>
-                <div class="hireMe__button pt-4">
-                    
-                    <a href="https://wa.me/573106909551?text=Hola,%20vi%20tu%20portafolio" aria-label="Enviar mensaje al correo"
-                        class="cursor-pointer no-underline border-round-lg text-xl xl:text-sm">Contactame
-                    <i class="fa-brands fa-whatsapp"></i>
-                    </a>
-                </div>
+                <a class="nav__cta" href="https://wa.me/573106909551?text=Hola,%20vi%20tu%20portafolio" target="_blank" rel="noopener"
+                    aria-label="Escribirme por WhatsApp">
+                    <i class="fa-brands fa-whatsapp"></i> Hablemos
+                </a>
             </div>
         </nav>
     </header>
@@ -82,14 +79,14 @@
                         Construyo proyectos end-to-end: desde el firmware en microcontroladores hasta el backend en la nube, la app móvil y las interfaces web.
                         Me interesa resolver problemas reales integrando hardware, redes y software en un solo sistema cohesionado.</p>
                         <br>
-                    <p><strong>Proyecto principal:</strong> Argus Secure — plataforma de rastreo y seguridad para motos, en venta en Bogotá. La construí de punta a punta: servidores TCP propios para GPS 4G, backend Node.js en tiempo real, app Flutter en Google Play, webs React y un dispositivo propio con ESP32.</p>
+                    <p><strong>Proyecto principal:</strong> Argus Secure — plataforma de rastreo y seguridad para motos, en venta en Bogotá. La construí de punta a punta: servidores TCP propios, backend Node.js en tiempo real, app Flutter en Google Play, webs React y un dispositivo propio con ESP32.</p>
 
                     <div class="knowledge flex flex-column gap-3 mt-5">
                         <div class="knowledge flex flex-column gap-4 mt-5">
 
                         <div>
                             <p><strong>Sistemas embebidos & electrónica</strong></p>
-                            <p class="text-gray-500">ESP32 con ESP-IDF y FreeRTOS en C++, módem 4G, GPS, acelerómetro, diseño de placa en EasyEDA</p>
+                            <p class="text-gray-500">ESP32 con ESP-IDF y FreeRTOS en C++, módem 4G, sensores, diseño de placa en EasyEDA</p>
                             <div class="progress__bar">
                                 <span style="--width: 80%"></span>
                             </div>
@@ -97,7 +94,7 @@
 
                         <div>
                             <p><strong>Comunicación & redes IoT</strong></p>
-                            <p class="text-gray-500">TCP/IP, protocolos binarios de GPS (GT06), BLE con OTA, 4G y transmisión en tiempo real</p>
+                            <p class="text-gray-500">TCP/IP, protocolos binarios, BLE con OTA, 4G y transmisión en tiempo real</p>
                             <div class="progress__bar">
                                 <span style="--width: 75%"></span>
                             </div>
@@ -130,7 +127,7 @@
 
                     <div class="hireMe__button pt-4 flex md:justify-content-start justify-content-center">
                         <a href="https://wa.me/573106909551?text=Hola,%20vi%20tu%20portafolio" aria-label="Enviar mensaje al correo"
-                        class="cursor-pointer no-underline border-round-lg text-xl xl:text-sm">Contactame
+                        class="cursor-pointer no-underline border-round-lg text-xl xl:text-sm">Contáctame
                     <i class="fa-brands fa-whatsapp"></i>
                     </a>
                     </div>
@@ -258,7 +255,7 @@
                         <i class="fa-solid fa-signal"></i>
                     </div>
                     <div class="service__name">
-                        <p>GPS 4G y Bluetooth</p>
+                        <p>Rastreo 4G y Bluetooth</p>
                     </div>
                 </div>
 
@@ -413,8 +410,16 @@
                     <div class="project__info flex w-full flex-column justify-content-center align-items-center text-center">
                         <h2>Argus Secure</h2>
                         <p>
-                            Rastreo y seguridad para motos, en venta en Bogotá. Servidores TCP para GPS 4G · backend Node.js en tiempo real · app Flutter · webs React · dispositivo propio con ESP32. Ubicación en vivo, corte de motor remoto y alarmas.
+                            Rastreo y seguridad para motos, en venta en Bogotá. Backend Node.js en tiempo real · app Flutter · webs React · dispositivo propio con ESP32. Ubicación en vivo, corte de motor remoto y alarmas.
                         </p>
+                        <div class="project-buttons">
+                            <a href="https://argussecure.co" target="_blank" rel="noopener" class="project-btn primary">
+                                Ver sitio
+                            </a>
+                            <a href="https://play.google.com/store/apps/details?id=co.argussecure.app" target="_blank" rel="noopener" class="project-btn secondary">
+                                App en Google Play
+                            </a>
+                        </div>
                     </div>
                 </div>
 
@@ -452,7 +457,7 @@
 
                             <div class="hireMe__button pt-4">
                                 <a href="https://wa.me/573106909551?text=Hola,%20vi%20tu%20portafolio" aria-label="Enviar mensaje al correo"
-                                    class="cursor-pointer no-underline border-round-lg text-xl xl:text-sm">Contactame
+                                    class="cursor-pointer no-underline border-round-lg text-xl xl:text-sm">Contáctame
                                 <i class="fa-brands fa-whatsapp"></i>
                                 </a>
                             </div>
@@ -463,7 +468,7 @@
                             <h3>Enfoque</h3>
 
                             <p class="text-gray-400">Sistemas embebidos</p>
-                            <p class="text-gray-400">GPS 4G y Bluetooth</p>
+                            <p class="text-gray-400">Rastreo 4G y Bluetooth</p>
                             <p class="text-gray-400">Backend & APIs</p>
                             <p class="text-gray-400">Integración de sistemas</p>
                         </div>

@@ -94,6 +94,32 @@ h1, h2, h3, .logo {
     color: var(--on-accent);
 }
 
+/* Botón de contacto del menú: borde azul, se rellena al pasar el mouse. Alineado con los
+   enlaces del menú (antes era un bloque azul más abajo que el resto). */
+.nav__cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 1.5rem;
+    padding: 0.55rem 1.1rem;
+    border: 1px solid var(--secondary-bg-color);
+    border-radius: 8px;
+    color: var(--secondary-bg-color);
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background-color 0.2s, color 0.2s;
+}
+.nav__cta:hover {
+    background-color: var(--secondary-bg-color);
+    color: var(--on-accent);
+}
+.nav__cta .fa-whatsapp { color: inherit; font-size: 1rem; }
+@media screen and (max-width: 1200px) {
+    .nav__cta { margin-top: 0; font-size: 1.1rem; padding: 0.8rem 1.4rem; }
+}
+
 
 
 
