@@ -1,517 +1,254 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
     <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="Description" content="portafolio" />
-    <title>Portafolio Leonardo Cuadros</title>
-    <link rel="stylesheet" href="style.css" />
+    <title>Leonardo Cuadros — Desarrollador full stack e IoT</title>
+    <meta name="description" content="Desarrollador full stack e IoT en Bogotá. Construí Argus Secure, una plataforma de rastreo para motos en venta: backend Node.js en tiempo real, app Flutter, webs React, servidores Linux y hardware con ESP32." />
 
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://unpkg.com/primeflex@^3/primeflex.css">
-    <link rel="stylesheet" href="https://unpkg.com/primeflex/themes/saga-blue.css">
+    <!-- Vista previa al compartir el link (WhatsApp, LinkedIn) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://andrescutellez.com/" />
+    <meta property="og:title" content="Leonardo Cuadros — Desarrollador full stack e IoT" />
+    <meta property="og:description" content="Construí Argus Secure, una plataforma de rastreo para motos en venta en Bogotá: backend, apps, infraestructura y hardware." />
+    <meta property="og:image" content="https://andrescutellez.com/assets/argus-web.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <script src="https://kit.fontawesome.com/b3f17f1dac.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css" />
 </head>
 
 <body>
-    <!-- HEADER -->
-    <header class="flex w-full fixed top-0 z-1">
-        <nav class="flex justify-content-between w-full navbar">
-            <span class="logo cursor-pointer" onclick="scrollToSection('home')">
-                <!--ANDRESCUTELLEZ-->
-            </span>
-            <input type="checkbox" aria-label="Checkbox para mostrar y quitar hamburger menu"
-                class="checkbox xl:hidden">
-            <div class="hamburger__lines">
-                <span class="line line1"></span>
-                <span class="line line2"></span>
-                <span class="line line3"></span>
-            </div>
-            <div class="header__info flex align-items-center gap-3">
-                <ul class="flex flex-column xl:flex-row list-none">
-                    <li onclick="scrollToSection('home')">Inicio</li>
-                    <li onclick="scrollToSection('about')">Sobre mí</li>
-                    <li onclick="scrollToSection('education')">Formacion</li>
-                    <li onclick="scrollToSection('services')">Enfoque</li>
-                    <li onclick="scrollToSection('portfolio')">Proyectos</li>
-                    <li onclick="scrollToSection('contact')">Contacto</li>
-                </ul>
+    <!-- MENÚ -->
+    <header class="nav">
+        <div class="wrap nav__inner">
+            <a class="nav__brand" href="#inicio">Leonardo Cuadros</a>
+            <button class="nav__toggle" aria-label="Abrir menú" aria-expanded="false" onclick="toggleMenu()">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="nav__links" id="menu">
+                <a href="#argus" onclick="closeMenu()">Argus Secure</a>
+                <a href="#habilidades" onclick="closeMenu()">Habilidades</a>
+                <a href="#proyectos" onclick="closeMenu()">Proyectos</a>
+                <a href="#formacion" onclick="closeMenu()">Formación</a>
                 <a class="nav__cta" href="https://wa.me/573106909551?text=Hola,%20vi%20tu%20portafolio" target="_blank" rel="noopener"
-                    aria-label="Escribirme por WhatsApp">
-                    <i class="fa-brands fa-whatsapp"></i> Hablemos
-                </a>
-            </div>
-        </nav>
+                    aria-label="Escribirme por WhatsApp"><i class="fa-brands fa-whatsapp"></i> Hablemos</a>
+            </nav>
+        </div>
     </header>
-    <!--HOME PAGE -->
-    <div class="container">
-        <section id="home"
-            class="home__page flex align-items-center justify-content-center xl\:justify-content-between grid grid-nogutter gap-4">
-            <div class="left__content col-12 xl:col-6">
-                <div class="message__bubble triangle mb-4 md:mb-2">
-                    <div class="message__text p-2 sm:p-3 text-center">
-                        <p>Hola, Yo soy</p>
-                    </div>
-                </div>
-                <h1 class="text-3xl sm:text-5xl md:text-7xl">Leonardo Cuadros</h1>
-                <p class="text-gray-500">
-                    Desarrollo sistemas inteligentes que integran hardware, software y redes para resolver problemas reales.
+
+    <main>
+        <!-- INICIO -->
+        <section id="inicio" class="hero wrap">
+            <div class="hero__text">
+                <p class="hero__role">Desarrollador full stack e IoT · Bogotá</p>
+                <h1>Leonardo Cuadros</h1>
+                <p class="hero__lede">
+                    Construí <strong>Argus Secure</strong>, una plataforma de rastreo y seguridad para motos que hoy está
+                    en venta: backend en tiempo real, app móvil, webs, servidores e incluso el hardware.
                 </p>
-                <div class="home__buttons flex align-items-center gap-2 mt-6">
-                    <a href=".\assets\HOJA DE VIDA.pdf" aria-label="Descargar curriculum"
-                        class="cursor-pointer border-round-lg no-underline" download>Descargar CV</a>
-                    
+                <div class="hero__actions">
+                    <a class="btn btn--primary" href="#argus">Ver Argus Secure</a>
+                    <a class="btn btn--ghost" href="./assets/HOJA DE VIDA.pdf" download><i class="fa-solid fa-file-arrow-down"></i> Descargar CV</a>
+                    <a class="btn btn--ghost" href="https://www.linkedin.com/in/andrescutellez/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</a>
                 </div>
             </div>
-            <div class="right__content col-9 sm:col-6 xl:col-5">
-                <img src=".\assets\foto.perfil.png" alt="Foto perfil" width="100" height="100">
+            <div class="hero__photo">
+                <img src="./assets/foto.perfil.png" alt="Leonardo Cuadros" width="360" height="360">
             </div>
         </section>
-        <!--ABOUT ME-->
-        <section id="about" class="about__me w-full min-h-screen flex align-items-center">
-  
-                <div class="aboutMe__info col-12 md:col-6 md:pr-6 pt-0">
-                    <h1 class="text-3xl md:text-5xl">Sobre mí</h1>
-                    <p class="text-gray-500"><p class="text-gray-500">
-                        Técnico en electrónica y desarrollo de software con enfoque en sistemas IoT, comunicaciones inalámbricas y arquitectura de software.
-                        Construyo proyectos end-to-end: desde el firmware en microcontroladores hasta el backend en la nube, la app móvil y las interfaces web.
-                        Me interesa resolver problemas reales integrando hardware, redes y software en un solo sistema cohesionado.</p>
-                        <br>
-                    <p><strong>Proyecto principal:</strong> Argus Secure — plataforma de rastreo y seguridad para motos, en venta en Bogotá. La construí de punta a punta: servidores TCP propios, backend Node.js en tiempo real, app Flutter en Google Play, webs React y un dispositivo propio con ESP32.</p>
 
-                    <div class="knowledge flex flex-column gap-3 mt-5">
-                        <div class="knowledge flex flex-column gap-4 mt-5">
-
-                        <div>
-                            <p><strong>Sistemas embebidos & electrónica</strong></p>
-                            <p class="text-gray-500">ESP32 con ESP-IDF y FreeRTOS en C++, módem 4G, sensores, diseño de placa en EasyEDA</p>
-                            <div class="progress__bar">
-                                <span style="--width: 80%"></span>
-                            </div>
-                        </div>
-
-                        <div>
-                            <p><strong>Comunicación & redes IoT</strong></p>
-                            <p class="text-gray-500">TCP/IP, protocolos binarios, BLE con OTA, 4G y transmisión en tiempo real</p>
-                            <div class="progress__bar">
-                                <span style="--width: 75%"></span>
-                            </div>
-                        </div>
-
-                        <div>
-                            <p><strong>Backend & APIs</strong></p>
-                            <p class="text-gray-500">Node.js, Express, Socket.io, JWT, MongoDB, PostgreSQL/PostGIS, pagos en línea, notificaciones push</p>
-                            <div class="progress__bar">
-                                <span style="--width: 68%"></span>
-                            </div>
-                        </div>
-
-                        <div>
-                            <p><strong>Desarrollo de aplicaciones</strong></p>
-                            <p class="text-gray-500">Flutter (app en Google Play), React y mapas en vivo con MapLibre</p>
-                            <div class="progress__bar">
-                                <span style="--width: 62%"></span>
-                            </div>
-                        </div>
-
-                        <p class="text-gray-400">
-                            ESP32 · BLE · TCP/IP · Node.js · MongoDB · PostgreSQL · React · Flutter · Linux · Docker · nginx
-                        </p>
-
-                        </div>
-
-                    </div>
-                    <div class="hireMe__button mt-5"></div>
-
-                    <div class="hireMe__button pt-4 flex md:justify-content-start justify-content-center">
-                        <a href="https://wa.me/573106909551?text=Hola,%20vi%20tu%20portafolio" aria-label="Enviar mensaje al correo"
-                        class="cursor-pointer no-underline border-round-lg text-xl xl:text-sm">Contáctame
-                    <i class="fa-brands fa-whatsapp"></i>
-                    </a>
-                    </div>
-
-                </div>
-                <div class="image col p-0 mt-6 md:mt-0">
-                    <img src="./assets/1744806323101.jpg" alt="Foto relacionado a acerca de mí" width="100" height="100">
-                </div>
-
-        </section>
-    </div>
-
-        <section id="education" class="education w-full pt-8 pb-8">
-
-            <div class="education__title text-center mb-6">
-                <h1 class="text-3xl md:text-5xl">Formación</h1>
-                <p class="text-gray-400">Mi base técnica en desarrollo, electrónica y sistemas</p>
-            </div>
-
-            <div class="education__container flex flex-wrap justify-content-center gap-4">
-
-                <!-- ITEM -->
-
-                <div class="education__card card">
-                    <img src=".\assets\ucompensar.png" alt="ucompensar" class="edu-logo">
-                    <h3>Fundación Universitaria Compensar</h3>
-                    <p>Tecnico profesional en programacion de aplicaciones de software</p>
-                    <a href=".\assets\Leonardo Andres Cuadros Tellez_DP.pdf" target="_blank">
-                        <i class="fa-solid fa-file-arrow-down"></i> Ver certificado
-                    </a>
-                </div>
-
-                <div class="education__card card">
-                    <img src=".\assets\ucompensar.png" alt="ucompensar" class="edu-logo">
-                    <h3>Fundación Universitaria Compensar</h3>
-                    <p>Ingeniería de Software (en curso)</p>
-                    <br>
-                    <a href="#" target="_blank">
-                        <i class="fa-solid fa-file-arrow-down"></i> Ver certificado
-                    </a>
-                </div>
-
-                <div class="education__card card">
-                    <img src="./assets/SENA.png" alt="SENA" class="edu-logo">
-                    <h3>Servicio nacional de aprendizaje SENA</h3>
-                    <p>Técnico en electrónica industrial</p>
-                    <br>
-                    <a href=".\assets\TEcnico electronico.png" target="_blank">
-                        <i class="fa-solid fa-file-arrow-down"></i> Ver certificado
-                    </a>
-                </div>
-
-                <div class="education__card card">
-                    <img src="./assets/utp.png" alt="UTP" class="edu-logo">
-                    <h3>Misión TIC - UTP</h3>
-                    <br>
-                    <p>Desarrollo de software (enfoque móvil)</p>
-                    <br>
-                    <a href="https://certificadomisionticutp.com/apiv1/public/docs/4B/_1022993562-.pdf" target="_blank">
-                        <i class="fa-solid fa-file-arrow-down"></i> Ver certificado
-                    </a>
-                </div>
-
-                <div class="education__card card">
-                    <img src="./assets/atenea.png" alt="ATENEA" class="edu-logo">
-                    <h3>Atenea - Sergio Arboleda</h3>
-                    <br>
-                    <p>Diplomado en desarrollo de software</p>
-                    <br>
-                    <a href="https://firmas.usergioarboleda.edu.co/signer/#/verifications?uid=a4e990ac-50f1-4df3-be06-7ea8c0f566fa&userName=secretaria.general%40usa.edu.co&fileName=LEONARDO+ANDRES+CUADROS+TELLEZ.pdf" target="_blank">
-                        <i class="fa-solid fa-file-arrow-down"></i> Ver certificado
-                    </a>
-                </div>
-
-                <div class="education__card card">
-                    <img src=".\assets\aluraoracle.png" alt="ALURA" class="edu-logo">
-                    <h3>Alura Latam</h3>
-                    <br>
-                    <p>Formación Frontend (HTML, CSS)</p>
-                    <br>
-                    <a href="https://app.aluracursos.com/degree/certificate/226954ab-16de-4761-aec1-50cb867ccce8/" target="_blank">
-                        <i class="fa-solid fa-file-arrow-down"></i> Ver certificado
-                    </a>
-                </div>
-
-                <div class="education__card card">
-                    <img src=".\assets\aluraoracle.png" alt="ALURA" class="edu-logo">
-                    <h3>Alura Latam - Oracle</h3>
-                    <br>
-                    <p>Front End G5 - ONE</p>
-                    <br>
-                    <a href="https://app.aluracursos.com/degree/certificate/24167f87-37dd-4f44-8927-dbd6c5b750c2" target="_blank">
-                        <i class="fa-solid fa-file-arrow-down"></i> Ver certificado
-                    </a>
-                </div>
-
-            </div>
-
-            </section>
-
-
-    <!--SERVICES -->
-    <div class="container">
-    <section id="services" class="services min-h-full w-full pb-7">
-            <div class="services__title flex flex-column gap-3 text-center">
-                <h1 class="text-3xl md:text-5xl">En lo que estoy trabajando</h1>
-                <p class="text-gray-400 text-sm md:text-base">
-                    Lo que construyo y mantengo hoy en Argus Secure: hardware, servidores, apps e infraestructura en producción.
+        <!-- CASO DESTACADO: ARGUS -->
+        <section id="argus" class="section">
+            <div class="wrap">
+                <h2>Argus Secure</h2>
+                <p class="section__lede">
+                    Rastreo y seguridad para motos en Bogotá. El dueño ve su moto en vivo, recibe una alarma si alguien la
+                    mueve y puede apagarle el motor desde el celular. Lo diseñé y construí de punta a punta, solo.
                 </p>
-            </div>
 
-            <div class="services__card w-full grid grid-nogutter mt-7 gap-5 justify-content-center">
+                <div class="case">
+                    <a class="case__shot" href="https://argussecure.co" target="_blank" rel="noopener">
+                        <img src="./assets/argus-web.jpg" alt="Página de Argus Secure (argussecure.co)" width="1536" height="639" loading="lazy">
+                    </a>
 
-                <div class="card flex align-items-center col-12 sm:col-6 lg:col-4 gap-3 p-2">
-                    <div class="service__logo flex align-items-center justify-content-center">
-                        <i class="fa-solid fa-microchip"></i>
+                    <div class="case__facts">
+                        <div class="fact"><strong>En venta</strong><span>desde octubre de 2026</span></div>
+                        <div class="fact"><strong>Google Play</strong><span>app Android publicada</span></div>
+                        <div class="fact"><strong>24/7</strong><span>motos reales conectadas</span></div>
+                        <div class="fact"><strong>+340</strong><span>pruebas automatizadas</span></div>
                     </div>
-                    <div class="service__name">
-                        <p>Proyectos con ESP32</p>
+
+                    <div class="case__grid">
+                        <div class="card">
+                            <h3><i class="fa-solid fa-server"></i> Backend</h3>
+                            <p>Node.js y Express con servidores TCP propios para dos tipos de rastreador, API REST y
+                                Socket.io en tiempo real. MongoDB y PostgreSQL con PostGIS, JWT, notificaciones push y
+                                pagos en línea (ePayco y Addi).</p>
+                        </div>
+                        <div class="card">
+                            <h3><i class="fa-solid fa-mobile-screen"></i> Apps</h3>
+                            <p>App Flutter en Google Play, web React para clientes (instalable en iPhone) y consola React
+                                para la central de monitoreo, administración, finanzas y ventas. Mapas en vivo con MapLibre.</p>
+                        </div>
+                        <div class="card">
+                            <h3><i class="fa-solid fa-cloud"></i> Infraestructura</h3>
+                            <p>Servidor Linux con nginx, PM2, HTTPS, firewall y fail2ban. Motor de rutas OSRM en Docker para
+                                dibujar los viajes por las calles. Copias cifradas diarias en Cloudflare R2 y Oracle Cloud.</p>
+                        </div>
+                        <div class="card">
+                            <h3><i class="fa-solid fa-microchip"></i> Hardware propio</h3>
+                            <p>Argus Pro, en prototipo: ESP32 con ESP-IDF y FreeRTOS en C++, módem 4G, acelerómetro y
+                                Bluetooth con actualización inalámbrica. Placa diseñada en EasyEDA.</p>
+                        </div>
+                    </div>
+
+                    <p class="case__features">
+                        <strong>Funciones:</strong> ubicación en vivo · corte de motor remoto que espera a que la moto se
+                        detenga · alarmas · geocercas de parqueo · viajes ajustados a las calles · sala de recuperación con
+                        voz tipo radio · links de seguimiento para la policía.
+                    </p>
+
+                    <div class="case__actions">
+                        <a class="btn btn--primary" href="https://argussecure.co" target="_blank" rel="noopener">Ver argussecure.co</a>
+                        <a class="btn btn--ghost" href="https://play.google.com/store/apps/details?id=co.argussecure.app" target="_blank" rel="noopener"><i class="fa-brands fa-google-play"></i> App en Google Play</a>
                     </div>
                 </div>
-
-                <div class="card flex align-items-center col-12 sm:col-6 lg:col-4 gap-3 p-2">
-                    <div class="service__logo flex align-items-center justify-content-center">
-                        <i class="fa-solid fa-signal"></i>
-                    </div>
-                    <div class="service__name">
-                        <p>Rastreo 4G y Bluetooth</p>
-                    </div>
-                </div>
-
-                <div class="card flex align-items-center col-12 sm:col-6 lg:col-4 gap-3 p-2">
-                    <div class="service__logo flex align-items-center justify-content-center">
-                        <i class="fa-solid fa-server"></i>
-                    </div>
-                    <div class="service__name">
-                        <p>Backend en tiempo real y APIs</p>
-                    </div>
-                </div>
-
-                <div class="card flex align-items-center col-12 sm:col-6 lg:col-4 gap-3 p-2">
-                    <div class="service__logo flex align-items-center justify-content-center">
-                        <i class="fa-solid fa-code"></i>
-                    </div>
-                    <div class="service__name">
-                        <p>Apps web y móviles</p>
-                    </div>
-                </div>
-
-                <div class="card flex align-items-center col-12 sm:col-6 lg:col-4 gap-3 p-2">
-                    <div class="service__logo flex align-items-center justify-content-center">
-                        <i class="fa-solid fa-diagram-project"></i>
-                    </div>
-                    <div class="service__name">
-                        <p>Integración de sistemas</p>
-                    </div>
-                </div>
-
-                <div class="card flex align-items-center col-12 sm:col-6 lg:col-4 gap-3 p-2">
-                    <div class="service__logo flex align-items-center justify-content-center">
-                        <i class="fa-solid fa-server"></i>
-                    </div>
-                    <div class="service__name">
-                        <p>Servidores Linux y despliegue</p>
-                    </div>
-                </div>
-
             </div>
         </section>
-        </div>
 
-
-        <!--PORTFOLIO -->
-        <section id="portfolio" class="portfolio w-full pb-8 pt-8">
-
-        <!-- Proyectos -->
-        <div class="portfolio__title flex flex-column gap-3 text-center">
-            <h1 class="text-3xl md:text-5xl">Proyectos</h1>
-            <p class="text-gray-400 text-sm md:text-base">
-                Proyectos desarrollados y en proceso, enfocados en la creación de sistemas reales y soluciones tecnológicas.
-            </p>
-        </div>
-
-        <!-- FILTROS -->
-        <div class="portfolio__gallery">
-
-            <div class="gallery__categories mb-5 mt-5">
-                <ul class="flex list-none flex-wrap justify-content-center gap-3">
-                    <li class="filter-item active" data-filter="all">Todos</li>
-                    <li class="filter-item" data-filter="web">Web</li>
-                    <li class="filter-item" data-filter="backend">Backend</li>
-                    <li class="filter-item" data-filter="iot">IoT</li>
-                    <li class="filter-item" data-filter="system">Sistemas</li>
-                </ul>
+        <!-- HABILIDADES -->
+        <section id="habilidades" class="section section--alt">
+            <div class="wrap">
+                <h2>Habilidades</h2>
+                <p class="section__lede">Lo que uso a diario para llevar un producto a producción.</p>
+                <div class="skills">
+                    <div class="card">
+                        <h3>Backend</h3>
+                        <ul class="tags"><li>Node.js</li><li>Express</li><li>Socket.io</li><li>REST</li><li>TCP</li><li>JWT</li><li>MongoDB</li><li>PostgreSQL</li><li>PostGIS</li></ul>
+                    </div>
+                    <div class="card">
+                        <h3>Frontend y móvil</h3>
+                        <ul class="tags"><li>React</li><li>Vite</li><li>JavaScript</li><li>Flutter</li><li>Dart</li><li>MapLibre</li><li>HTML y CSS</li></ul>
+                    </div>
+                    <div class="card">
+                        <h3>Infraestructura</h3>
+                        <ul class="tags"><li>Linux</li><li>nginx</li><li>Docker</li><li>PM2</li><li>Git</li><li>Cloudflare R2</li><li>Oracle Cloud</li></ul>
+                    </div>
+                    <div class="card">
+                        <h3>IoT y electrónica</h3>
+                        <ul class="tags"><li>ESP32</li><li>ESP-IDF</li><li>FreeRTOS</li><li>C++</li><li>4G</li><li>Bluetooth LE</li><li>EasyEDA</li></ul>
+                    </div>
+                </div>
             </div>
-
-            <!-- PROYECTOS -->
-            <div class="proyect__gallery flex justify-content-center align-items-center flex-wrap gap-3">
-
-                <!-- PROYECTO 1 -->
-
-                                <div class="project__card web">
-                    <img src="./assets/portafolio.png" alt="Portafolio">
-
-                    <div class="overlay"></div>
-
-                    <div class="project__info flex w-full flex-column justify-content-center align-items-center text-center">
-                        <h2>Portafolio personal</h2>
-
-                        <p>
-                            Mi portafolio personal como un proyecto, diseño moderno y responsive, con certificaciones.
-                        </p>
-
-                        <a href="https://andrescutellez.com" target="_blank">
-                            <i class="fa-solid fa-arrow-right-long"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <div class="project__card system">
-
-                    <img src="./assets/interventoria.png" alt="Sistema de interventoría">
-
-                    <div class="overlay"></div>
-
-                    <div class="project__info flex w-full flex-column justify-content-center align-items-center text-center">
-
-                        <h2>Sistema de gestión de tickets</h2>
-
-                        <p>
-                            Sistema web para gestión de proyectos de interventoría, con asignación de responsables, seguimiento en tiempo real y trazabilidad completa de cada proceso.
-                        </p>
-
-                        <div class="project-buttons">
-
-                            <a href="https://interventoria.infinityfree.me/" target="_blank" class="project-btn primary">
-                                Ver demo
-                            </a>
-
-                            <a href="https://github.com/Andrescutellez/sistema-tickets" target="_blank" class="project-btn secondary">
-                                Código
-                            </a>
-
-                        </div>
-
-                    </div>
-                </div>
-
-
-                <!-- RECICONDOR -->
-                <div class="project__card web system">
-                    <img src="./assets/recicondor.png" alt="Recicondor — App ECA recicladora">
-
-                    <div class="overlay"></div>
-
-                    <div class="project__info flex w-full flex-column justify-content-center align-items-center text-center">
-                        <h2>Recicondor</h2>
-                        <p>
-                            Aplicación web para el manejo de una ECA recicladora. Gestión de materiales, ingresos y operaciones. TypeScript · Supabase · PostgreSQL · Tailwind.
-                        </p>
-                        <div class="project-buttons">
-                            <a href="https://recicondor.vercel.app" target="_blank" class="project-btn primary">
-                                Ver demo
-                            </a>
-                            <a href="https://github.com/Andrescutellez/recicondor" target="_blank" class="project-btn secondary">
-                                Código
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- ARGUS SECURE -->
-                <div class="project__card iot backend argus-featured">
-                    <img src="./assets/argus.png" alt="Argus Secure — Sistema IoT">
-
-                    <span class="badge-wip">En producción</span>
-
-                    <div class="overlay"></div>
-
-                    <div class="project__info flex w-full flex-column justify-content-center align-items-center text-center">
-                        <h2>Argus Secure</h2>
-                        <p>
-                            Rastreo y seguridad para motos, en venta en Bogotá. Backend Node.js en tiempo real · app Flutter · webs React · dispositivo propio con ESP32. Ubicación en vivo, corte de motor remoto y alarmas.
-                        </p>
-                        <div class="project-buttons">
-                            <a href="https://argussecure.co" target="_blank" rel="noopener" class="project-btn primary">
-                                Ver sitio
-                            </a>
-                            <a href="https://play.google.com/store/apps/details?id=co.argussecure.app" target="_blank" rel="noopener" class="project-btn secondary">
-                                App en Google Play
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-
-        </div>
-
         </section>
 
-        <!--FOOTER -->
-        <footer id="contact" class="footer w-full pt-8 pb-6 justify-content-center">
-
-                    <div class="container grid">
-
-                        <!-- MARCA -->
-                        <div class="col-12 md:col-4 flex flex-column gap-3">
-                            <h2 class="logo">LEONARDO CUADROS</h2>
-                            <p class="text-gray-400">
-                                Desarrollo sistemas conectados integrando hardware, software y redes.
-                            </p>
-
-                            <div class="social__mediaIcons flex gap-3 mt-3">
-                                <a href="https://www.linkedin.com/in/andrescutellez/" target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
-                                <a href="https://github.com/Andrescutellez" target="_blank"><i class="fa-brands fa-github"></i></a>
-                                <a href="https://www.instagram.com/andrescutellez/" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+        <!-- OTROS PROYECTOS -->
+        <section id="proyectos" class="section">
+            <div class="wrap">
+                <h2>Otros proyectos</h2>
+                <div class="projects">
+                    <article class="card project">
+                        <img src="./assets/recicondor.png" alt="Recicondor" loading="lazy">
+                        <div class="project__body">
+                            <h3>Recicondor</h3>
+                            <p>App web para administrar una estación de reciclaje: materiales, ingresos y operación diaria.</p>
+                            <ul class="tags tags--sm"><li>TypeScript</li><li>Supabase</li><li>PostgreSQL</li><li>Tailwind</li></ul>
+                            <div class="project__links">
+                                <a href="https://recicondor.vercel.app" target="_blank" rel="noopener">Ver demo</a>
+                                <a href="https://github.com/Andrescutellez/recicondor" target="_blank" rel="noopener">Código</a>
                             </div>
                         </div>
-
-                        <!-- CONTACTO -->
-                        <div class="col-12 md:col-4 flex flex-column gap-3">
-                            <h3>Contacto</h3>
-
-                            <p><i class="fa-solid fa-envelope"></i> andrescutellez@hotmail.com</p>
-                            <p><i class="fa-solid fa-phone"></i> +57 310 690 9551</p>
-
-                            <div class="hireMe__button pt-4">
-                                <a href="https://wa.me/573106909551?text=Hola,%20vi%20tu%20portafolio" aria-label="Enviar mensaje al correo"
-                                    class="cursor-pointer no-underline border-round-lg text-xl xl:text-sm">Contáctame
-                                <i class="fa-brands fa-whatsapp"></i>
-                                </a>
+                    </article>
+                    <article class="card project">
+                        <img src="./assets/interventoria.png" alt="Sistema de gestión de tickets" loading="lazy">
+                        <div class="project__body">
+                            <h3>Gestión de tickets</h3>
+                            <p>Sistema web para proyectos de interventoría: responsables, seguimiento y trazabilidad de cada proceso.</p>
+                            <div class="project__links">
+                                <a href="https://interventoria.infinityfree.me/" target="_blank" rel="noopener">Ver demo</a>
+                                <a href="https://github.com/Andrescutellez/sistema-tickets" target="_blank" rel="noopener">Código</a>
                             </div>
                         </div>
+                    </article>
+                </div>
+            </div>
+        </section>
 
-                        <!-- ENFOQUE -->
-                        <div class="col-12 md:col-4 flex flex-column gap-3">
-                            <h3>Enfoque</h3>
-
-                            <p class="text-gray-400">Sistemas embebidos</p>
-                            <p class="text-gray-400">Rastreo 4G y Bluetooth</p>
-                            <p class="text-gray-400">Backend & APIs</p>
-                            <p class="text-gray-400">Integración de sistemas</p>
-                        </div>
-
+        <!-- FORMACIÓN -->
+        <section id="formacion" class="section section--alt">
+            <div class="wrap">
+                <h2>Formación</h2>
+                <div class="edu">
+                    <div class="card edu__item">
+                        <span class="edu__year">En curso</span>
+                        <h3>Ingeniería de Software</h3>
+                        <p>Fundación Universitaria Compensar</p>
                     </div>
-
-                    <!-- FOOTER FINAL -->
-                    <div class="footer__bottom text-center mt-6">
-                        <p class="text-gray-500">© 2026 Leonardo Cuadros — Construyendo sistemas</p>
+                    <div class="card edu__item">
+                        <span class="edu__year">2023 – 2026</span>
+                        <h3>Técnico profesional en programación de aplicaciones de software</h3>
+                        <p>Fundación Universitaria Compensar</p>
+                        <a href="./assets/Leonardo Andres Cuadros Tellez_DP.pdf" target="_blank" rel="noopener">Ver certificado</a>
                     </div>
+                    <div class="card edu__item">
+                        <span class="edu__year">2018 – 2021</span>
+                        <h3>Técnico en electrónica industrial</h3>
+                        <p>SENA</p>
+                        <a href="./assets/TEcnico electronico.png" target="_blank" rel="noopener">Ver certificado</a>
+                    </div>
+                    <div class="card edu__item">
+                        <span class="edu__year">2023</span>
+                        <h3>Diplomado en desarrollo de software</h3>
+                        <p>Atenea — Universidad Sergio Arboleda</p>
+                        <a href="https://firmas.usergioarboleda.edu.co/signer/#/verifications?uid=a4e990ac-50f1-4df3-be06-7ea8c0f566fa&userName=secretaria.general%40usa.edu.co&fileName=LEONARDO+ANDRES+CUADROS+TELLEZ.pdf" target="_blank" rel="noopener">Ver certificado</a>
+                    </div>
+                    <div class="card edu__item">
+                        <span class="edu__year">2022</span>
+                        <h3>Desarrollo de software con énfasis móvil</h3>
+                        <p>Misión TIC — Universidad Tecnológica de Pereira</p>
+                        <a href="https://certificadomisionticutp.com/apiv1/public/docs/4B/_1022993562-.pdf" target="_blank" rel="noopener">Ver certificado</a>
+                    </div>
+                    <div class="card edu__item">
+                        <span class="edu__year">2023</span>
+                        <h3>Front End — ONE (Oracle Next Education)</h3>
+                        <p>Alura Latam y Oracle</p>
+                        <a href="https://app.aluracursos.com/degree/certificate/24167f87-37dd-4f44-8927-dbd6c5b750c2" target="_blank" rel="noopener">Ver certificado</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
 
-                    </footer>
+    <!-- CONTACTO -->
+    <footer id="contacto" class="footer">
+        <div class="wrap">
+            <h2>¿Hablamos?</h2>
+            <p class="section__lede">Busco un rol como desarrollador backend, full stack o IoT. Respondo rápido.</p>
+            <div class="contact">
+                <a class="btn btn--primary" href="https://wa.me/573106909551?text=Hola,%20vi%20tu%20portafolio" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+                <a class="btn btn--ghost" href="mailto:andrescutellez@hotmail.com"><i class="fa-solid fa-envelope"></i> andrescutellez@hotmail.com</a>
+                <a class="btn btn--ghost" href="https://www.linkedin.com/in/andrescutellez/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</a>
+                <a class="btn btn--ghost" href="https://github.com/Andrescutellez" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> GitHub</a>
+            </div>
+            <p class="footer__copy">© 2026 Leonardo Cuadros</p>
+        </div>
+    </footer>
 
-                        </div>
-
-                    </body>
-<script>
-    const filterContainer = document.querySelector(".gallery__categories");
-    const galleryItems = document.querySelectorAll(".project__card");
-
-    filterContainer.addEventListener("click", (event) => {
-        if (event.target.classList.contains("filter-item")) {
-            filterContainer.querySelector(".active").classList.remove("active");
-            event.target.classList.add("active")
-            const filterValue = event.target.getAttribute("data-filter")
-            galleryItems.forEach(item => {
-                if (item.classList.contains(filterValue) || filterValue === "all") {
-                    item.classList.remove("hide")
-                    item.classList.add("show")
-                } else {
-                    item.classList.remove("show")
-                    item.classList.add("hide")
-                }
-            })
+    <script>
+        // Menú del celular: abre/cierra y se cierra al elegir una sección.
+        function toggleMenu() {
+            const open = document.getElementById('menu').classList.toggle('is-open');
+            document.querySelector('.nav__toggle').setAttribute('aria-expanded', open);
         }
-    })
-
-    function scrollToSection(sectionId){
-        document.getElementById(sectionId).scrollIntoView({behavior:"smooth"})
-
-        // cerrar menú
-    document.querySelector('.checkbox').checked = false;
-    }
-</script>
+        function closeMenu() {
+            document.getElementById('menu').classList.remove('is-open');
+            document.querySelector('.nav__toggle').setAttribute('aria-expanded', 'false');
+        }
+    </script>
+</body>
 
 </html>
