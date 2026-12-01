@@ -95,6 +95,15 @@ h3 { font-size: 1.05rem; margin-bottom: 0.5rem; }
 /* ── Argus ── */
 .case__shot img { border-radius: 14px; border: 1px solid var(--border); }
 .case__shot:hover img { border-color: var(--accent); }
+.case__phones { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 1rem; }
+.case__phones figure { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 1rem 1rem .8rem; }
+.case__phones img { width: min(220px, 100%); margin-inline: auto; border-radius: 18px; }
+.case__phones figcaption { text-align: center; color: var(--text-2); font-size: .86rem; margin-top: .7rem; }
+@media (max-width: 640px) {
+    /* En el celular las tres pantallas se deslizan de lado en vez de apilarse */
+    .case__phones { grid-auto-flow: column; grid-template-columns: none; grid-auto-columns: 70%; overflow-x: auto; scroll-snap-type: x mandatory; }
+    .case__phones figure { scroll-snap-align: start; }
+}
 .case__facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin: 1.5rem 0; }
 .fact { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1rem 1.2rem; }
 .fact strong { display: block; font-family: var(--font-title); font-size: 1.4rem; color: var(--accent); }
